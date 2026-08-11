@@ -5,7 +5,7 @@ const Player = ({currentSong, onNextSong}) => {
 
     if(!currentSong) return null
 
-    const audioUrl = `https://musicplayer-sf6s.onrender.com${currentSong.filePath}`;
+    const audioUrl = `https://musicplayer-sf6s.onrender.com${currentSong.filepath}`;
 
   return (
     <div className='player-bar'>
